@@ -1,0 +1,17 @@
+Microsoft Win32 API Reference - https://learn.microsoft.com/en-us/windows/win32/api/
+Windows API Index - https://learn.microsoft.com/en-us/windows/win32/apiindex/windows-api-list
+Win32 Desktop App Development - https://learn.microsoft.com/en-us/windows/win32/
+Microsoft Sysinternals - https://learn.microsoft.com/en-us/sysinternals/
+Process Monitor - https://learn.microsoft.com/en-us/sysinternals/downloads/procmon
+Sysmon - https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+MITRE ATT&CK - https://attack.mitre.org/
+MITRE ATT&CK: Process Injection - https://attack.mitre.org/techniques/T1055/
+MITRE ATT&CK: Access Token Manipulation - https://attack.mitre.org/techniques/T1134/
+MITRE ATT&CK: Clear Windows Event Logs - https://attack.mitre.org/techniques/T1070/001/
+SigmaHQ Official Site - https://sigmahq.io/
+Sigma Rule Repository - https://github.com/SigmaHQ/sigma
+YARA Documentation - https://yara.readthedocs.io/en/stable/
+YARA Writing Rules - https://yara.readthedocs.io/en/stable/writingrules.html
+Windows Internals, Part 1 - https://www.microsoftpressstore.com/store/windows-internals-part-1-9780735684188
+Windows Internals, Part 2 - https://www.microsoftpressstore.com/store/windows-internals-part-2-9780135462409
+Practical Malware Analysis & Triage - https://www.amazon.com/Practical-Malware-Analysis-Triage-Hands/dp/1718501947

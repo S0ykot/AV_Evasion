@@ -1,0 +1,15 @@
+https://xbz0n.sh/blog/living-off-the-land-windows
+https://antiscan.me/
+https://kleenscan.com/index
+https://book.hacktricks.xyz/windows-hardening/av-bypass
+https://github.com/tkmru/awesome-edr-bypass
+https://github.com/CyberSecurityUP/Red-Team-Exercises
+https://github.com/Offensive-Panda/ProcessInjectionTechniques
+https://axelarator.github.io/posts/codesigningcerts/
+https://posts.specterops.io/what-is-it-that-makes-a-microsoft-executable-a-microsoft-executable-b43ac612195e
+https://pentestlab.blog/2017/11/06/hijacking-digital-signatures/
+https://www.blackhat.com/docs/us-16/materials/us-16-Nipravsky-Certificate-Bypass-Hiding-And-Executing-Malware-From-A-Digitally-Signed-Executable-wp.pdf
+https://github.com/mawg0ud/InvisMalware
+https://github.com/WithSecureLabs/lolcerts
+https://github.com/rasta-mouse/OST-C2-Spec
+https://github.com/CrossC2/CrossC2Kit
